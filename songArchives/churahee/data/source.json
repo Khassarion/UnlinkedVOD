@@ -12790,9 +12790,8 @@
                     "title": "Pookie",
                     "time": "25:38",
                     "artist": "피프티피프티",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Pookie 25:38 ?"
+                    "rawLine": "🎤 Pookie 25:38"
                 }
             ]
         },
@@ -12828,10 +12827,10 @@
             ]
         },
         {
-            "title": "[버블란] 노동아리 첫 회식(w. 뜨사 상득 스노 요한)",
+            "title": "소통 - 차카데미 - 노동아리 첫 회식(롤 - 오버워치 - 발로란트)(w. 뜨사 상득 스노 요한)",
             "date": "2026-11-05",
             "url": "https://vod.sooplive.com/player/211846973",
-            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_5FE21D1E_298369687_2_r",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_4D8F9C85_298369687_1_r&column=2&t=1795340113",
             "subscribePlusRequired": false,
             "songInfo": [
                 {
@@ -12853,33 +12852,32 @@
                     "title": "힐링이 필요해",
                     "time": "36:08",
                     "artist": "로이킴",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 힐링이 필요해 (로이킴) 36:08 ?"
+                    "rawLine": "🎤 힐링이 필요해 (로이킴) 36:08"
                 },
                 {
                     "title": "북두칠성",
-                    "time": "00:41:26",
+                    "time": "00:41:31",
                     "artist": "로이킴",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 북두칠성 (로이킴) 00:41:26 ~ 00:45:12 ?"
+                    "rawLine": "🎤 북두칠성 (로이킴) 00:41:31 ~ 00:45:12 ☆ /* 목잠김 */"
                 },
                 {
                     "title": "NEON",
                     "time": "47:09",
                     "artist": "A2O LITE",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 NEON (A2O LITE) 47:09 ?"
+                    "rawLine": "🎤 NEON (A2O LITE) 47:09 ☆"
                 }
             ]
         },
         {
-            "title": "[버블란] 노동아리 신입 환영회(w. 강하나 상득 요한)",
+            "title": "소통 - 차카데미 - 노동아리 신입 환영회(배그 - 발로란트)(w. 강하나 꾸름달 상득 요한)",
             "date": "2026-11-06",
             "url": "https://vod.sooplive.com/player/211924675",
-            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261106_4604EBD9_298393677_2_r",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261106_A2B6B6C8_298393677_1_r&column=2&t=1795340250",
             "subscribePlusRequired": false,
             "songInfo": [
                 {
@@ -12893,58 +12891,53 @@
                     "title": "꿈꾸던 어른이 되었나요?",
                     "time": "3:25:59",
                     "artist": "머무르",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 꿈꾸던 어른이 되었나요? 3:25:59 ※?"
+                    "rawLine": "🎤 꿈꾸던 어른이 되었나요? 3:25:59 ※☆"
                 }
             ]
         },
         {
-            "title": "[버블란] 일찍 켜버리기",
+            "title": "소통",
             "date": "2026-11-07",
             "url": "https://vod.sooplive.com/player/211980399",
-            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r&column=2&t=1795340484",
             "subscribePlusRequired": false,
             "songInfo": [
                 {
                     "title": "I",
                     "time": "32:06",
                     "artist": "태연",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 I 32:06 ? /* 클립없음 */"
+                    "rawLine": "🎤 I 32:06  /* 클립없음 */"
                 },
                 {
                     "title": "너를 그리는 시간",
                     "time": "41:33",
                     "artist": "태연",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 너를 그리는 시간 (태연) 41:33 ? /* 클립없음 */"
+                    "rawLine": "🎤 너를 그리는 시간 (태연) 41:33 /* 클립없음 */"
                 },
                 {
                     "title": "Weekend",
                     "time": "47:43",
                     "artist": "태연",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Weekend (태연) 47:43 ?"
+                    "rawLine": "🎤 Weekend (태연) 47:43"
                 },
                 {
                     "title": "Pookie",
                     "time": "1:11:17",
                     "artist": "피프티피프티",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Pookie 1:11:17 ? /* 클립없음 */"
+                    "rawLine": "🎤 Pookie 1:11:17 /* 클립없음 */"
                 },
                 {
                     "title": "Cupid",
                     "time": "1:15:23",
                     "artist": "피프티피프티",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Cupid (FIFTY FIFTY) 1:15:23 ? /* 클립없음 */"
+                    "rawLine": "🎤 Cupid (FIFTY FIFTY) 1:15:23 /* 클립없음 */"
                 }
             ]
         },
@@ -12966,19 +12959,18 @@
             ]
         },
         {
-            "title": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+            "title": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
             "date": "2026-11-10",
             "url": "https://vod.sooplive.com/player/212266337",
-            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
             "subscribePlusRequired": false,
             "songInfo": [
                 {
                     "title": "눈사람",
                     "time": "1:24:04",
                     "artist": "정승환",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 눈사람 1:24:04 ?"
+                    "rawLine": "🎤 눈사람 1:24:04"
                 },
                 {
                     "title": "입춘",
@@ -12992,25 +12984,25 @@
                     "title": "하루 종일 비가 내렸어",
                     "time": "3:41:25",
                     "artist": "디아",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 하루종일 비가 내렸어 (디아) 3:41:25 ?"
+                    "rawLine": "🎤 하루종일 비가 내렸어 (디아) 3:41:25 ■☆"
                 },
                 {
                     "title": "Love wins all",
                     "time": "3:56:28",
                     "artist": "아이유",
-                    "groupMembers": "강하나, 히무루",
+                    "groupMembers": "강하나, 츄라희, 히무루",
                     "groupSong": true,
-                    "rawLine": "🎶 Love wins all (아이유) 3:56:28 (강하나, 히무루)"
+                    "rawLine": "🎶 Love wins all (아이유) 3:56:28 (강하나, 츄라희, 히무루)"
                 },
                 {
                     "title": "끝이 아닌 것 같아서",
                     "time": "4:13:04",
                     "artist": "바닐라 어쿠스틱",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 끝이 아닌 것 같아서 (바닐라 어쿠스틱) 4:13:04 ?"
+                    "rawLine": "🎤 끝이 아닌 것 같아서 (바닐라 어쿠스틱) 4:13:04 ■☆"
                 },
                 {
                     "title": "소나기",
@@ -13039,51 +13031,48 @@
             ]
         },
         {
-            "title": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+            "title": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
             "date": "2026-11-14",
             "url": "https://vod.sooplive.com/player/212640485",
-            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
             "subscribePlusRequired": false,
             "songInfo": [
                 {
                     "title": "주옥같다",
                     "time": "40:15",
                     "artist": "고옥희",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 주옥같다 40:15 ?"
+                    "rawLine": "🎤 주옥같다 40:15"
                 },
                 {
                     "title": "밤, 바다",
                     "time": "45:27",
                     "artist": "최유리",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 밤, 바다 (최유리) 45:27 ?"
+                    "rawLine": "🎤 밤, 바다 (최유리) 45:27"
                 },
                 {
                     "title": "Never Ending Story",
                     "time": "51:42",
                     "artist": "아이유",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Never Ending Story 51:42 ?"
+                    "rawLine": "🎤 Never Ending Story 51:42 ☆"
                 },
                 {
                     "title": "이자벨라의 자장가",
                     "time": "1:00:58",
                     "artist": "약속의 네버랜드",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 이자벨라의 자장가 1:00:58 ?"
+                    "rawLine": "🎤 이자벨라의 자장가 1:00:58"
                 },
                 {
                     "title": "가끔 내가",
                     "time": "1:27:02",
                     "artist": "김나영",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 가끔 내가 (김나영) 1:27:02 ?"
+                    "rawLine": "🎤 가끔 내가 (김나영) 1:27:02 ☆"
                 },
                 {
                     "title": "만찬가",
@@ -13161,9 +13150,10 @@
                     "title": "야수",
                     "time": "3:50:22",
                     "artist": "김필선",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 야수 (김필선) 3:50:22 ?"
+                    "rawLine": "🎤 야수 (김필선) 3:50:22 ○☆"
                 }
             ]
         },
@@ -13189,6 +13179,112 @@
                     "recommended": true,
                     "groupSong": false,
                     "rawLine": "🎤 나의 어깨에 기대어요 (10CM) 36:12 ☆ /* 4키 연습 */"
+                }
+            ]
+        },
+        {
+            "title": "[버블란] 내코가석자 건실하게",
+            "date": "2026-11-27",
+            "url": "https://vod.sooplive.com/player/213765865",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261127_1C92EDBD_298899785_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "겨울아이",
+                    "time": "1:18:00",
+                    "artist": "이종용",
+                    "noMistake": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 겨울아이 (이종용) 1:18:00 ○ /* 마크 소리 첨가 */"
+                }
+            ]
+        },
+        {
+            "title": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+            "date": "2026-11-29",
+            "url": "https://vod.sooplive.com/player/213947729",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "꿈꾸던 어른이 되었나요?",
+                    "time": "1:00:29",
+                    "artist": "머무르",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 꿈꾸던 어른이 되었나요? (머무르) 1:00:29 ?"
+                },
+                {
+                    "title": "봄 내음보다 너를",
+                    "time": "1:15:14",
+                    "artist": "김나영",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 봄 내음보다 너를 (김나영) 1:15:14 ?"
+                },
+                {
+                    "title": "파탈리테",
+                    "time": "1:37:40",
+                    "artist": "심규선",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 파탈리테 (심규선) 1:37:40 ?"
+                },
+                {
+                    "title": "겨울봄",
+                    "time": "1:45:35",
+                    "artist": "이세계아이돌",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 겨울봄 (이세계아이돌) 1:45:35 ?"
+                },
+                {
+                    "title": "입춘",
+                    "time": "1:56:49",
+                    "artist": "한로로",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 입춘 (한로로) 1:56:49 ?"
+                },
+                {
+                    "title": "입춘",
+                    "time": "2:04:13",
+                    "artist": "한로로",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 입춘 2:04:13 ?"
+                },
+                {
+                    "title": "나만 몰랐던 이야기",
+                    "time": "2:13:44",
+                    "artist": "아이유",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 나만 몰랐던 이야기 (아이유) 2:13:44 ?"
+                },
+                {
+                    "title": "오늘 헤어졌어요",
+                    "time": "2:22:47",
+                    "artist": "윤하",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 오늘 헤어졌어요 (윤하) 2:22:47 ?"
+                },
+                {
+                    "title": "웃으며",
+                    "time": "2:32:26",
+                    "artist": "신예영",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 웃으며 (신예영) 2:32:26 ?"
+                },
+                {
+                    "title": "이것은 아마 마지막 꽃잎",
+                    "time": "2:40:53",
+                    "artist": "심규선",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 이것은 아마 마지막 꽃잎 (심규선) 2:40:53 ?"
                 }
             ]
         }

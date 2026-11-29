@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-11-25T15:46:01.584547+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-11-29T22:49:32.221850+00:00";
 const songs = [
   {
     "title": "-ERROR",
@@ -690,13 +690,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=4438",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -2052,13 +2052,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=5098",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -2135,7 +2135,7 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=7515",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
@@ -2331,8 +2331,8 @@ const songs = [
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261013_5F6AD0D3_297810753_2_r",
         "subscribePlusRequired": true,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -2952,7 +2952,7 @@ const songs = [
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -4196,13 +4196,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=6003",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
-        "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "noMistake": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -4421,13 +4421,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=8583",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -4485,13 +4485,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=5503",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -4599,9 +4599,9 @@ const songs = [
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261016_AC8FA07B_297890331_1_r&column=2&t=1792379004",
         "subscribePlusRequired": false,
-        "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "noMistake": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -4843,9 +4843,9 @@ const songs = [
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261016_AC8FA07B_297890331_1_r&column=2&t=1792379004",
         "subscribePlusRequired": false,
-        "noMistake": false,
+        "noMistake": true,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -5875,13 +5875,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=7859",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -6105,13 +6105,13 @@ const songs = [
       {
         "date": "2026-11-23",
         "url": "https://vod.sooplive.com/player/213430415?change_second=6319",
-        "videoTitle": "살아낫다 33/330(11연차)",
+        "videoTitle": "살아낫다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }

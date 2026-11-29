@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-11-25T19:21:23.571174+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-11-29T22:51:54.088524+00:00";
 const songs = [
   {
     "title": "0+0",
@@ -1114,13 +1114,13 @@ const songs = [
       {
         "date": "2026-11-07",
         "url": "https://vod.sooplive.com/player/211980399?change_second=4523",
-        "videoTitle": "[버블란] 일찍 켜버리기",
+        "videoTitle": "소통",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r&column=2&t=1795340484",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -1152,9 +1152,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=9019",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -2198,9 +2198,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=8771",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -2282,13 +2282,13 @@ const songs = [
       {
         "date": "2026-11-07",
         "url": "https://vod.sooplive.com/player/211980399?change_second=1926",
-        "videoTitle": "[버블란] 일찍 켜버리기",
+        "videoTitle": "소통",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r&column=2&t=1795340484",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -3472,15 +3472,15 @@ const songs = [
       {
         "date": "2026-11-10",
         "url": "https://vod.sooplive.com/player/212266337?change_second=14188",
-        "videoTitle": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+        "videoTitle": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
         "needsReview": false,
         "groupSong": true,
-        "groupMembers": "강하나, 히무루"
+        "groupMembers": "강하나, 츄라희, 히무루"
       }
     ]
   },
@@ -3888,13 +3888,13 @@ const songs = [
       {
         "date": "2026-11-05",
         "url": "https://vod.sooplive.com/player/211846973?change_second=2829",
-        "videoTitle": "[버블란] 노동아리 첫 회식(w. 뜨사 상득 스노 요한)",
+        "videoTitle": "소통 - 차카데미 - 노동아리 첫 회식(롤 - 오버워치 - 발로란트)(w. 뜨사 상득 스노 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_5FE21D1E_298369687_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_4D8F9C85_298369687_1_r&column=2&t=1795340113",
         "subscribePlusRequired": false,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -3998,13 +3998,13 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=3102",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -4404,20 +4404,20 @@ const songs = [
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       },
       {
         "date": "2026-11-07",
         "url": "https://vod.sooplive.com/player/211980399?change_second=4277",
-        "videoTitle": "[버블란] 일찍 켜버리기",
+        "videoTitle": "소통",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r&column=2&t=1795340484",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -5989,13 +5989,13 @@ const songs = [
       {
         "date": "2026-11-07",
         "url": "https://vod.sooplive.com/player/211980399?change_second=2863",
-        "videoTitle": "[버블란] 일찍 켜버리기",
+        "videoTitle": "소통",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r&column=2&t=1795340484",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -6432,13 +6432,13 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=5222",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -6672,6 +6672,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=6335",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -6698,6 +6711,19 @@ const songs = [
         "videoTitle": "소통 - 싱크룸(w.강하나 뜨사 산동 야옴 요한) - 후열 feign",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260422_9CF02E83_293431483_1_r&column=2&t=1777366368",
+        "subscribePlusRequired": false,
+        "noMistake": true,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-11-27",
+        "url": "https://vod.sooplive.com/player/213765865?change_second=4680",
+        "videoTitle": "[버블란] 내코가석자 건실하게",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261127_1C92EDBD_298899785_2_r",
         "subscribePlusRequired": false,
         "noMistake": true,
         "recommended": false,
@@ -6985,9 +7011,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=6847",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -8170,9 +8196,9 @@ const songs = [
       {
         "date": "2026-11-06",
         "url": "https://vod.sooplive.com/player/211924675?change_second=1670",
-        "videoTitle": "[버블란] 노동아리 신입 환영회(w. 강하나 상득 요한)",
+        "videoTitle": "소통 - 차카데미 - 노동아리 신입 환영회(배그 - 발로란트)(w. 강하나 꾸름달 상득 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261106_4604EBD9_298393677_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261106_A2B6B6C8_298393677_1_r&column=2&t=1795340250",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -8183,9 +8209,22 @@ const songs = [
       {
         "date": "2026-11-06",
         "url": "https://vod.sooplive.com/player/211924675?change_second=12359",
-        "videoTitle": "[버블란] 노동아리 신입 환영회(w. 강하나 상득 요한)",
+        "videoTitle": "소통 - 차카데미 - 노동아리 신입 환영회(배그 - 발로란트)(w. 강하나 꾸름달 상득 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261106_4604EBD9_298393677_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261106_A2B6B6C8_298393677_1_r&column=2&t=1795340250",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": true,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=3629",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -8492,13 +8531,13 @@ const songs = [
       {
         "date": "2026-11-10",
         "url": "https://vod.sooplive.com/player/212266337?change_second=15184",
-        "videoTitle": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+        "videoTitle": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
         "subscribePlusRequired": false,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -8569,6 +8608,19 @@ const songs = [
         "noMistake": false,
         "recommended": false,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=8024",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -9063,13 +9115,13 @@ const songs = [
       {
         "date": "2026-11-07",
         "url": "https://vod.sooplive.com/player/211980399?change_second=2493",
-        "videoTitle": "[버블란] 일찍 켜버리기",
+        "videoTitle": "소통",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261107_EC89EAFF_298420587_1_r&column=2&t=1795340484",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -9850,13 +9902,13 @@ const songs = [
       {
         "date": "2026-11-10",
         "url": "https://vod.sooplive.com/player/212266337?change_second=5044",
-        "videoTitle": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+        "videoTitle": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -10423,9 +10475,9 @@ const songs = [
       {
         "date": "2026-11-05",
         "url": "https://vod.sooplive.com/player/211846973?change_second=760",
-        "videoTitle": "[버블란] 노동아리 첫 회식(w. 뜨사 상득 스노 요한)",
+        "videoTitle": "소통 - 차카데미 - 노동아리 첫 회식(롤 - 오버워치 - 발로란트)(w. 뜨사 상득 스노 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_5FE21D1E_298369687_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_4D8F9C85_298369687_1_r&column=2&t=1795340113",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -11580,9 +11632,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=6515",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -12775,13 +12827,13 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=2727",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -13284,9 +13336,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=10645",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -13751,6 +13803,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=4514",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -14077,14 +14142,14 @@ const songs = [
       },
       {
         "date": "2026-11-05",
-        "url": "https://vod.sooplive.com/player/211846973?change_second=2486",
-        "videoTitle": "[버블란] 노동아리 첫 회식(w. 뜨사 상득 스노 요한)",
+        "url": "https://vod.sooplive.com/player/211846973?change_second=2491",
+        "videoTitle": "소통 - 차카데미 - 노동아리 첫 회식(롤 - 오버워치 - 발로란트)(w. 뜨사 상득 스노 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_5FE21D1E_298369687_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_4D8F9C85_298369687_1_r&column=2&t=1795340113",
         "subscribePlusRequired": false,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -14278,9 +14343,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=9309",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -16207,9 +16272,9 @@ const songs = [
       {
         "date": "2026-11-10",
         "url": "https://vod.sooplive.com/player/212266337?change_second=15964",
-        "videoTitle": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+        "videoTitle": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -16570,9 +16635,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=8470",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -18115,9 +18180,9 @@ const songs = [
       {
         "date": "2026-11-05",
         "url": "https://vod.sooplive.com/player/211846973?change_second=629",
-        "videoTitle": "[버블란] 노동아리 첫 회식(w. 뜨사 상득 스노 요한)",
+        "videoTitle": "소통 - 차카데미 - 노동아리 첫 회식(롤 - 오버워치 - 발로란트)(w. 뜨사 상득 스노 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_5FE21D1E_298369687_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_4D8F9C85_298369687_1_r&column=2&t=1795340113",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": true,
@@ -18445,9 +18510,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=11894",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -18748,13 +18813,13 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=13822",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
-        "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "noMistake": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -20424,6 +20489,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=8567",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -21604,6 +21682,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=9146",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -21985,6 +22076,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=9653",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -22228,13 +22332,13 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=3658",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -22434,15 +22538,41 @@ const songs = [
       {
         "date": "2026-11-10",
         "url": "https://vod.sooplive.com/player/212266337?change_second=12697",
-        "videoTitle": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+        "videoTitle": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
         "needsReview": false,
         "groupSong": true,
         "groupMembers": "강하나, 츄라희"
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=7009",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=7453",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -22975,13 +23105,13 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=2415",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -24221,6 +24351,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213947729?change_second=5860",
+        "videoTitle": "[버블란] 후열 발로(w. 강하나 꾸름달 스노 요한)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_0988A47E_298950451_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -24599,13 +24742,13 @@ const songs = [
       {
         "date": "2026-11-10",
         "url": "https://vod.sooplive.com/player/212266337?change_second=13285",
-        "videoTitle": "[버블란] 후열 싱크룸(w. 강하나 요한 히무루)",
+        "videoTitle": "소통 - 노래 맞히기 - 후열 싱크룸(w. 강하나 요한 히무루)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_F46B5403_298493351_1_r&column=2&t=1795340894",
         "subscribePlusRequired": false,
         "noMistake": false,
-        "recommended": false,
-        "needsReview": true,
+        "recommended": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -24773,9 +24916,9 @@ const songs = [
       {
         "date": "2026-11-14",
         "url": "https://vod.sooplive.com/player/212640485?change_second=10256",
-        "videoTitle": "[버블란] 싱크룸 후열(w. 김병살 상득 요한 코이)",
+        "videoTitle": "소통 - 싱크룸 - 후열 롤(w. 김병살 상득 요한 코이)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_701B5D76_298591649_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261114_4262ECD4_298591649_1_r&column=2&t=1795341672",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -25939,13 +26082,13 @@ const songs = [
       {
         "date": "2026-11-05",
         "url": "https://vod.sooplive.com/player/211846973?change_second=2168",
-        "videoTitle": "[버블란] 노동아리 첫 회식(w. 뜨사 상득 스노 요한)",
+        "videoTitle": "소통 - 차카데미 - 노동아리 첫 회식(롤 - 오버워치 - 발로란트)(w. 뜨사 상득 스노 요한)",
         "views": 1000,
-        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_5FE21D1E_298369687_2_r",
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261105_4D8F9C85_298369687_1_r&column=2&t=1795340113",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
-        "needsReview": true,
+        "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
       }

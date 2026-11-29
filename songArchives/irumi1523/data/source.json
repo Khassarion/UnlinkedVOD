@@ -2578,25 +2578,25 @@
                     "title": "숲",
                     "time": "2:29:21",
                     "artist": "최유리",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 2:29:21 숲 ?"
+                    "rawLine": "🎤 2:29:21 숲 ○☆"
                 },
                 {
                     "title": "아틀란티스 소녀",
                     "time": "2:35:09",
                     "artist": "보아",
-                    "needsReview": true,
+                    "noMistake": true,
                     "groupSong": false,
-                    "rawLine": "🎤 2:35:09 아틀란티스 소녀 (보아) ?"
+                    "rawLine": "🎤 2:35:09 아틀란티스 소녀 (보아) ○"
                 },
                 {
                     "title": "뭔가 잘못됐어",
                     "time": "6:03:21",
                     "artist": "권진아",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 6:03:21 뭔가 잘못됐어 (권진아) ?"
+                    "rawLine": "🎤 6:03:21 뭔가 잘못됐어 (권진아)"
                 }
             ]
         },
@@ -2810,9 +2810,9 @@
                     "title": "너의 바다",
                     "time": "4:10:54",
                     "artist": "호피폴라",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 4:10:54 너의 바다 ?"
+                    "rawLine": "🎤 4:10:54 너의 바다 ■☆☆"
                 }
             ]
         },
@@ -3573,7 +3573,7 @@
             ]
         },
         {
-            "title": "살아낫다 33/330(11연차)",
+            "title": "살아낫다",
             "date": "2026-11-23",
             "url": "https://vod.sooplive.com/player/213430415",
             "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
@@ -3583,41 +3583,39 @@
                     "title": "Love In The Ice",
                     "time": "1:13:58",
                     "artist": "동방신기",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 1:13:58 Love In The Ice (동방신기) ?"
+                    "rawLine": "🎤 1:13:58 Love In The Ice (동방신기)"
                 },
                 {
                     "title": "꿈꾸던 어른이 되었나요?",
                     "time": "1:24:58",
                     "artist": "머무르",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 1:24:58 꿈꾸던 어른이 되었나요? ?"
+                    "rawLine": "🎤 1:24:58 꿈꾸던 어른이 되었나요? ☆"
                 },
                 {
                     "title": "숨",
                     "time": "1:31:43",
                     "artist": "박효신",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 1:31:43 숨 ?"
+                    "rawLine": "🎤 1:31:43 숨 ■"
                 },
                 {
                     "title": "생각을 멈추다 보면",
                     "time": "1:40:03",
                     "artist": "최유리",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 1:40:03 생각을 멈추다 보면 ?"
+                    "rawLine": "🎤 1:40:03 생각을 멈추다 보면 ○☆"
                 },
                 {
                     "title": "품",
                     "time": "1:45:19",
                     "artist": "마크툽",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 1:45:19 품 (마크툽) ?"
+                    "rawLine": "🎤 1:45:19 품 (마크툽) ■"
                 },
                 {
                     "title": "나였으면",
@@ -3630,17 +3628,16 @@
                     "title": "청춘만화",
                     "time": "2:10:59",
                     "artist": "이무진",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 2:10:59  청춘만화 ?"
+                    "rawLine": "🎤 2:10:59  청춘만화 ☆"
                 },
                 {
                     "title": "수채화 Love in Color",
                     "time": "2:23:03",
                     "artist": "태연",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 2:23:03 수채화 Love in Color (태연) ?"
+                    "rawLine": "🎤 2:23:03 수채화 Love in Color (태연)"
                 }
             ]
         }
