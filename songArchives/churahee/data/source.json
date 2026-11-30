@@ -12942,19 +12942,18 @@
             ]
         },
         {
-            "title": "[버블란] 싱싱미역 상태입ㄴ디ㅏ",
+            "title": "소통",
             "date": "2026-11-08",
             "url": "https://vod.sooplive.com/player/212076259",
-            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261108_59E29A2A_298445555_1_r",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261108_59E29A2A_298445555_1_r&column=2&t=1795340588",
             "subscribePlusRequired": false,
             "songInfo": [
                 {
                     "title": "주옥같다",
                     "time": "33:43",
                     "artist": "고옥희",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 주옥같다 33:43 ?"
+                    "rawLine": "🎤 주옥같다 33:43 /* 얼마나 ㅈㅇ같은지 감도 안 옴;; */"
                 }
             ]
         },
@@ -13210,81 +13209,79 @@
                     "title": "꿈꾸던 어른이 되었나요?",
                     "time": "1:00:29",
                     "artist": "머무르",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 꿈꾸던 어른이 되었나요? (머무르) 1:00:29 ?"
+                    "rawLine": "🎤 꿈꾸던 어른이 되었나요? (머무르) 1:00:29 ○☆"
                 },
                 {
                     "title": "봄 내음보다 너를",
                     "time": "1:15:14",
                     "artist": "김나영",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 봄 내음보다 너를 (김나영) 1:15:14 ?"
+                    "rawLine": "🎤 봄 내음보다 너를 (김나영) 1:15:14 ○☆"
                 },
                 {
                     "title": "파탈리테",
                     "time": "1:37:40",
                     "artist": "심규선",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 파탈리테 (심규선) 1:37:40 ?"
+                    "rawLine": "🎤 파탈리테 (심규선) 1:37:40 ○☆"
                 },
                 {
                     "title": "겨울봄",
                     "time": "1:45:35",
                     "artist": "이세계아이돌",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 겨울봄 (이세계아이돌) 1:45:35 ?"
-                },
-                {
-                    "title": "입춘",
-                    "time": "1:56:49",
-                    "artist": "한로로",
-                    "needsReview": true,
-                    "groupSong": false,
-                    "rawLine": "🎤 입춘 (한로로) 1:56:49 ?"
+                    "rawLine": "🎤 겨울봄 (이세계아이돌) 1:45:35 ○☆"
                 },
                 {
                     "title": "입춘",
                     "time": "2:04:13",
                     "artist": "한로로",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 입춘 2:04:13 ?"
+                    "rawLine": "🎤 입춘 2:04:13 ■☆ /* 나 진짜 이제까지 일부러 틀리는 줄 알았잖아 ^^ */"
                 },
                 {
                     "title": "나만 몰랐던 이야기",
                     "time": "2:13:44",
                     "artist": "아이유",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 나만 몰랐던 이야기 (아이유) 2:13:44 ?"
+                    "rawLine": "🎤 나만 몰랐던 이야기 (아이유) 2:13:44 ○☆"
                 },
                 {
                     "title": "오늘 헤어졌어요",
                     "time": "2:22:47",
                     "artist": "윤하",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 오늘 헤어졌어요 (윤하) 2:22:47 ?"
+                    "rawLine": "🎤 오늘 헤어졌어요 (윤하) 2:22:47 ☆"
                 },
                 {
                     "title": "웃으며",
                     "time": "2:32:26",
                     "artist": "신예영",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 웃으며 (신예영) 2:32:26 ?"
+                    "rawLine": "🎤 웃으며 (신예영) 2:32:26 ○☆ /* 이거야 이거 */"
                 },
                 {
                     "title": "이것은 아마 마지막 꽃잎",
                     "time": "2:40:53",
                     "artist": "심규선",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 이것은 아마 마지막 꽃잎 (심규선) 2:40:53 ?"
+                    "rawLine": "🎤 이것은 아마 마지막 꽃잎 (심규선) 2:40:53 ☆"
                 }
             ]
         }

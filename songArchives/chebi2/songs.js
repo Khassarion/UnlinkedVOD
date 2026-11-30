@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-11-26T03:51:10.167225+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-11-30T12:18:48.022684+00:00";
 const songs = [
   {
     "title": "#첫사랑",
@@ -525,6 +525,25 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      }
+    ]
+  },
+  {
+    "title": "Bad News",
+    "artist": "KISS OF LIFE",
+    "versions": [
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213941297?change_second=25761",
+        "videoTitle": "후열 싱크룸 회식에 잡혔습니다",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": true,
+        "groupMembers": "체비, 한결"
       }
     ]
   },
@@ -1809,6 +1828,19 @@ const songs = [
         "needsReview": false,
         "groupSong": true,
         "groupMembers": "체비, 모카, 플리, 임하밍, 문모모"
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213941297?change_second=23098",
+        "videoTitle": "후열 싱크룸 회식에 잡혔습니다",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": true,
+        "groupMembers": "따린, 비챤, 체비, 연초록"
       }
     ]
   },
@@ -2756,6 +2788,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213941297?change_second=26526",
+        "videoTitle": "후열 싱크룸 회식에 잡혔습니다",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": true,
+        "groupMembers": "체비, 한결"
       }
     ]
   },
@@ -3212,6 +3257,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213941297?change_second=26990",
+        "videoTitle": "후열 싱크룸 회식에 잡혔습니다",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": true,
+        "groupMembers": "체비, 한결"
       }
     ]
   },
@@ -4093,6 +4151,25 @@ const songs = [
     ]
   },
   {
+    "title": "다시 만난 세계",
+    "artist": "소녀시대",
+    "versions": [
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213941297?change_second=25100",
+        "videoTitle": "후열 싱크룸 회식에 잡혔습니다",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": true,
+        "groupMembers": "따린, 마냥, 비찬, 시리안 레인, 연초록, 체비, 한결"
+      }
+    ]
+  },
+  {
     "title": "달과 6펜스",
     "artist": "심규선",
     "versions": [
@@ -4225,6 +4302,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://vod.sooplive.com/player/213941297?change_second=26072",
+        "videoTitle": "후열 싱크룸 회식에 잡혔습니다",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": true,
+        "groupMembers": "체비, 한결"
       }
     ]
   },

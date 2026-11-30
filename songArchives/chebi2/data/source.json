@@ -4524,6 +4524,63 @@
                     "rawLine": "🎤 4:16:44  | 체비 - 꿈꾸던 어른이 되었나요?"
                 }
             ]
+        },
+        {
+            "title": "후열 싱크룸 회식에 잡혔습니다",
+            "date": "2026-11-29",
+            "url": "https://vod.sooplive.com/player/213941297",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261129_B5DA8CB3_298946109_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "Lonely",
+                    "time": "6:24:58",
+                    "artist": "투에니원",
+                    "groupMembers": "따린, 비챤, 체비, 연초록",
+                    "groupSong": true,
+                    "rawLine": "🎶 6:24:58 | 따린, 비챤, 체비, 연초록 - Lonely"
+                },
+                {
+                    "title": "다시 만난 세계",
+                    "time": "6:58:20",
+                    "artist": "소녀시대",
+                    "groupMembers": "따린, 마냥, 비찬, 시리안 레인, 연초록, 체비, 한결",
+                    "groupSong": true,
+                    "rawLine": "🎶 6:58:20 | 따린, 마냥, 비찬, 시리안 레인, 연초록, 체비, 한결 - 다시 만난 세계"
+                },
+                {
+                    "title": "Bad News",
+                    "time": "7:09:21",
+                    "artist": "KISS OF LIFE",
+                    "groupMembers": "체비, 한결",
+                    "groupSong": true,
+                    "rawLine": "🎶 7:09:21 | 체비, 한결 - Bad News"
+                },
+                {
+                    "title": "달과 6펜스",
+                    "time": "7:14:32",
+                    "artist": "심규선",
+                    "groupMembers": "체비, 한결",
+                    "groupSong": true,
+                    "rawLine": "🎶 7:14:32 | 체비, 한결 - 달과 6펜스"
+                },
+                {
+                    "title": "strawberry moon",
+                    "time": "7:22:06",
+                    "artist": "아이유",
+                    "groupMembers": "체비, 한결",
+                    "groupSong": true,
+                    "rawLine": "🎶 7:22:06 | 체비, 한결 - strawberry moon"
+                },
+                {
+                    "title": "그것이 당신의 행복일지라도",
+                    "time": "7:29:50",
+                    "artist": "DAZBEE",
+                    "groupMembers": "체비, 한결",
+                    "groupSong": true,
+                    "rawLine": "🎶 7:29:50 | 체비, 한결 - 그것이 당신의 행복일지라도"
+                }
+            ]
         }
     ]
 }
