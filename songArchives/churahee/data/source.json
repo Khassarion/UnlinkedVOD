@@ -4765,51 +4765,84 @@
             "date": "2025-08-13",
             "url": "https://vod.sooplive.com/player/168825917",
             "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20250813_47D9ACCB_286635378_2_r",
+            "subscribePlusRequired": false,
             "songInfo": [
                 {
                     "title": "Fine",
                     "time": "3:40:17",
-                    "artist": "태연"
+                    "artist": "태연",
+                    "groupSong": false,
+                    "rawLine": "🎤 Fine 3:40:17"
                 },
                 {
                     "title": "취기를 빌려",
                     "time": "3:51:38",
                     "artist": "산들",
-                    "noMistake": true
+                    "noMistake": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 취기를 빌려 3:51:38 ○"
                 },
                 {
                     "title": "혜성",
                     "time": "4:00:29",
-                    "artist": "윤하"
+                    "artist": "윤하",
+                    "groupSong": false,
+                    "rawLine": "🎤 혜성 4:00:29"
+                },
+                {
+                    "title": "여봉봉",
+                    "time": "4:08:35",
+                    "artist": "아율",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 여봉봉 4:08:35 ?"
+                },
+                {
+                    "title": "귀여워서 미안해",
+                    "time": "4:16:23",
+                    "artist": "나카무라 치즈루",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 귀여워서 미안해 4:16:23 ?"
                 },
                 {
                     "title": "몽환의 숲",
                     "time": "4:23:58",
                     "artist": "키네틱 플로우",
-                    "recommended": true
+                    "recommended": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 몽환의 숲 4:23:58 ☆"
                 },
                 {
                     "title": "RE : WIND",
                     "time": "4:33:49",
-                    "artist": "이세계아이돌"
+                    "artist": "이세계아이돌",
+                    "groupSong": false,
+                    "rawLine": "🎤 RE : WIND 4:33:49"
                 },
                 {
                     "title": "이름에게",
                     "time": "4:45:20",
                     "artist": "아이유",
-                    "noMistake": true
+                    "noMistake": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 이름에게 4:45:20 ○"
                 },
                 {
                     "title": "금요일에 만나요",
                     "time": "4:55:11",
-                    "artist": "아이유"
+                    "artist": "아이유",
+                    "groupSong": false,
+                    "rawLine": "🎤 금요일에 만나요 4:55:11"
                 },
                 {
                     "title": "Blueming",
                     "time": "5:04:43",
                     "artist": "아이유",
                     "noMistake": true,
-                    "recommended": true
+                    "recommended": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 Blueming 5:04:43 ○☆"
                 }
             ]
         },

@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-12-07T08:55:17.811980+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-12-07T09:00:04.887522+00:00";
 const songs = [
   {
     "title": "0+0",
@@ -7388,6 +7388,19 @@ const songs = [
     "title": "귀여워서 미안해",
     "artist": "나카무라 치즈루",
     "versions": [
+      {
+        "date": "2025-08-13",
+        "url": "https://vod.sooplive.com/player/168825917?change_second=15383",
+        "videoTitle": "소통 - R.E.P.O(w. 리츠 성하늘 히무루) - 후열 노래",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20250813_47D9ACCB_286635378_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
+      },
       {
         "date": "2023-08-23",
         "url": "https://vod.sooplive.com/player/106253011?change_second=4391",
@@ -19688,6 +19701,19 @@ const songs = [
     "title": "여봉봉",
     "artist": "아율",
     "versions": [
+      {
+        "date": "2025-08-13",
+        "url": "https://vod.sooplive.com/player/168825917?change_second=14915",
+        "videoTitle": "소통 - R.E.P.O(w. 리츠 성하늘 히무루) - 후열 노래",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20250813_47D9ACCB_286635378_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
+      },
       {
         "date": "2025-01-18",
         "url": "https://vod.sooplive.com/player/148561021?change_second=8477",
