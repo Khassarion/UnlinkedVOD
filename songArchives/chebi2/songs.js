@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-11-30T12:18:48.022684+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-12-07T08:10:22.000348+00:00";
 const songs = [
   {
     "title": "#첫사랑",
@@ -23,6 +23,19 @@ const songs = [
         "videoTitle": "MZ",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260330_B11397DC_292826109_1_r&column=2&t=1774891710",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://vod.sooplive.com/player/214532959?change_second=2320",
+        "videoTitle": "와우동 UP 해주ㅡ세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_225F4EEF_299104083_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -1771,6 +1784,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-03",
+        "url": "https://vod.sooplive.com/player/214364955?change_second=64690",
+        "videoTitle": "와우동 UP 한번씩 해주세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_E0A70143_299047037_3_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -2989,6 +3015,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://vod.sooplive.com/player/214532959?change_second=19136",
+        "videoTitle": "와우동 UP 해주ㅡ세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_225F4EEF_299104083_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -3069,6 +3108,25 @@ const songs = [
     ]
   },
   {
+    "title": "겨울봄",
+    "artist": "이세계아이돌",
+    "versions": [
+      {
+        "date": "2026-12-03",
+        "url": "https://vod.sooplive.com/player/214364955?change_second=39259",
+        "videoTitle": "와우동 UP 한번씩 해주세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_E0A70143_299047037_3_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
     "title": "고민중독",
     "artist": "QWER",
     "versions": [
@@ -3078,6 +3136,19 @@ const songs = [
         "videoTitle": "맞으면서 배우는 2부 랜드야",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260730_07CD5FD5_295972059_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://vod.sooplive.com/player/214532959?change_second=2710",
+        "videoTitle": "와우동 UP 해주ㅡ세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_225F4EEF_299104083_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -3534,7 +3605,7 @@ const songs = [
       },
       {
         "date": "2026-11-26",
-        "url": "https://vod.sooplive.com/player/213626413?change_second=15404",
+        "url": "https://vod.sooplive.com/player/213626413?change_second=15405",
         "videoTitle": "호드 죽여주세요 운고로 분화구 ",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261126_29B12D16_298866717_2_r",
@@ -3557,6 +3628,19 @@ const songs = [
         "videoTitle": "즐찾 5천 찍고 십어요",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260407_9958F6F9_293042885_1_r&column=2&t=1775945932",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-03",
+        "url": "https://vod.sooplive.com/player/214364955?change_second=37073",
+        "videoTitle": "와우동 UP 한번씩 해주세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_E0A70143_299047037_3_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -6170,6 +6254,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-01",
+        "url": "https://vod.sooplive.com/player/214182715?change_second=53715",
+        "videoTitle": "와우동 UP 해주세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_DCC7E7D7_299000285_3_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -6512,6 +6609,19 @@ const songs = [
         "videoTitle": "로볼록스 (≖_≖ )",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261020_7351B37C_297987337_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-11-28",
+        "url": "https://vod.sooplive.com/player/213875119?change_second=2475",
+        "videoTitle": "[걍불러2] 흰수염해적단 메인 녹음",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261128_8A6F8876_298924149_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -6941,6 +7051,19 @@ const songs = [
         "videoTitle": "재밌었다",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261006_0787AFD4_297635543_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-11-26",
+        "url": "https://vod.sooplive.com/player/213718389?change_second=13907",
+        "videoTitle": "나락행...",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261126_529A71C6_298885199_3_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -7729,6 +7852,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-03",
+        "url": "https://vod.sooplive.com/player/214364955?change_second=26939",
+        "videoTitle": "와우동 UP 한번씩 해주세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_E0A70143_299047037_3_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -7761,6 +7897,19 @@ const songs = [
         "videoTitle": "쳅이",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260320_47631161_292557481_1_r&column=2&t=1774029877",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://vod.sooplive.com/player/214532959?change_second=3157",
+        "videoTitle": "와우동 UP 해주ㅡ세요",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_225F4EEF_299104083_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,

@@ -11638,57 +11638,53 @@
                     "title": "부엉이",
                     "time": "2:41:07",
                     "artist": "KOKIA",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 부엉이 2:41:07 ?"
+                    "rawLine": "🎤 부엉이 2:41:07"
                 },
                 {
                     "title": "Cinderella",
                     "time": "2:48:50",
                     "artist": "타이미",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Cinderella 2:48:50 ?"
+                    "rawLine": "🎤 Cinderella 2:48:50"
                 },
                 {
                     "title": "몽환의 숲",
                     "time": "2:53:07",
                     "artist": "키네틱 플로우",
-                    "needsReview": true,
+                    "noMistake": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 몽환의 숲 2:53:07 ?"
+                    "rawLine": "🎤 몽환의 숲 2:53:07 ○■☆"
                 },
                 {
                     "title": "MIC Drop",
                     "time": "3:00:59",
                     "artist": "방탄소년단",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 MIC Drop (BTS) 3:00:59 ?"
+                    "rawLine": "🎤 MIC Drop (BTS) 3:00:59 ※"
                 },
                 {
                     "title": "땡",
                     "time": "3:02:03",
                     "artist": "RM, SUGA, j-hope",
-                    "needsReview": true,
+                    "noMistake": true,
                     "groupSong": false,
-                    "rawLine": "🎤 땡 (RM, SUGA, j-hope) 3:02:03 ?"
+                    "rawLine": "🎤 땡 (RM, SUGA, j-hope) 3:02:03 ○"
                 },
                 {
                     "title": "아이돌",
                     "time": "3:07:10",
                     "artist": "요아소비",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 아이돌 3:07:10 ?"
+                    "rawLine": "🎤 아이돌 3:07:10"
                 },
                 {
                     "title": "Nxde",
                     "time": "3:12:38",
                     "artist": "i-dle",
-                    "needsReview": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Nxde (i-dle) 3:12:38 ?"
+                    "rawLine": "🎤 Nxde (i-dle) 3:12:38"
                 },
                 {
                     "title": "Faded",
@@ -11710,9 +11706,16 @@
                     "title": "Speechless",
                     "time": "3:28:14",
                     "artist": "Naomi Scott",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Speechless (Naomi Scott) 3:28:14 ?"
+                    "rawLine": "🎤 Speechless (Naomi Scott) 3:28:14 ☆"
+                },
+                {
+                    "title": "Let It Go",
+                    "time": "3:31:57",
+                    "artist": "겨울왕국 OST",
+                    "groupSong": false,
+                    "rawLine": "🎤 Let It Go (겨울왕국 OST) 3:31:57"
                 },
                 {
                     "title": "사랑은 은하수 다방에서",
@@ -11725,19 +11728,19 @@
                 },
                 {
                     "title": "Pet",
-                    "time": "3:43:29",
+                    "time": "3:43:33",
                     "artist": "10CM",
-                    "needsReview": true,
+                    "noMistake": true,
                     "groupSong": false,
-                    "rawLine": "🎤 Pet 3:43:29 ?"
+                    "rawLine": "🎤 Pet 3:43:33 ○ /* 멍 */"
                 },
                 {
                     "title": "스물다섯, 스물하나",
                     "time": "3:48:26",
                     "artist": "자우림",
-                    "needsReview": true,
+                    "noMistake": true,
                     "groupSong": false,
-                    "rawLine": "🎤 스물다섯, 스물하나 3:48:26 ?"
+                    "rawLine": "🎤 스물다섯, 스물하나 3:48:26 ○"
                 },
                 {
                     "title": "나의 사춘기에게",
@@ -11751,9 +11754,9 @@
                     "title": "여봉봉",
                     "time": "4:02:23",
                     "artist": "아율",
-                    "needsReview": true,
+                    "recommended": true,
                     "groupSong": false,
-                    "rawLine": "🎤 여봉봉 4:02:23 ?"
+                    "rawLine": "🎤 여봉봉 4:02:23 ■☆ /* 와 2절까지 ?*/"
                 }
             ]
         },

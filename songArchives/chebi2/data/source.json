@@ -4518,10 +4518,10 @@
             "songInfo": [
                 {
                     "title": "꿈꾸던 어른이 되었나요?",
-                    "time": "4:16:44",
+                    "time": "4:16:45",
                     "artist": "머무르",
                     "groupSong": false,
-                    "rawLine": "🎤 4:16:44  | 체비 - 꿈꾸던 어른이 되었나요?"
+                    "rawLine": "🎤 4:16:45  | 체비 - 꿈꾸던 어른이 되었나요?"
                 }
             ]
         },
@@ -4579,6 +4579,128 @@
                     "groupMembers": "체비, 한결",
                     "groupSong": true,
                     "rawLine": "🎶 7:29:50 | 체비, 한결 - 그것이 당신의 행복일지라도"
+                }
+            ]
+        },
+        {
+            "title": "나락행...",
+            "date": "2026-11-26",
+            "url": "https://vod.sooplive.com/player/213718389",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261126_529A71C6_298885199_3_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "어른",
+                    "time": "3:51:47",
+                    "artist": "손디아",
+                    "groupSong": false,
+                    "rawLine": "🎤 3:51:47  | 체비 - 어른"
+                }
+            ]
+        },
+        {
+            "title": "[걍불러2] 흰수염해적단 메인 녹음",
+            "date": "2026-11-28",
+            "url": "https://vod.sooplive.com/player/213875119",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261128_8A6F8876_298924149_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "시간의 바깥",
+                    "time": "41:15",
+                    "artist": "아이유",
+                    "groupSong": false,
+                    "rawLine": "🎤 41:15  | 체비 - 시간의 바깥 (아이유)"
+                }
+            ]
+        },
+        {
+            "title": "와우동 UP 해주세요",
+            "date": "2026-12-01",
+            "url": "https://vod.sooplive.com/player/214182715",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_DCC7E7D7_299000285_3_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "소로",
+                    "time": "14:55:15",
+                    "artist": "심규선",
+                    "groupSong": false,
+                    "rawLine": "🎤 14:55:15 | 체비 - 소로"
+                }
+            ]
+        },
+        {
+            "title": "와우동 UP 한번씩 해주세요",
+            "date": "2026-12-03",
+            "url": "https://vod.sooplive.com/player/214364955",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_E0A70143_299047037_3_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "입춘",
+                    "time": "7:28:59",
+                    "artist": "한로로",
+                    "groupSong": false,
+                    "rawLine": "🎤 7:28:59 | 체비 - 입춘"
+                },
+                {
+                    "title": "끝났다는 것은 다시 시작된다는 것을",
+                    "time": "10:17:53",
+                    "artist": "산나비 OST",
+                    "groupSong": false,
+                    "rawLine": "🎤 10:17:53 | 체비 - 끝났다는 것은 다시 시작된다는 것을"
+                },
+                {
+                    "title": "겨울봄",
+                    "time": "10:54:19",
+                    "artist": "이세계아이돌",
+                    "groupSong": false,
+                    "rawLine": "🎤 10:54:19 | 체비 - 겨울봄"
+                },
+                {
+                    "title": "LETTER",
+                    "time": "17:58:10",
+                    "artist": "유다빈밴드",
+                    "groupSong": false,
+                    "rawLine": "🎤 17:58:10 | 체비  - LETTER"
+                }
+            ]
+        },
+        {
+            "title": "와우동 UP 해주ㅡ세요",
+            "date": "2026-12-05",
+            "url": "https://vod.sooplive.com/player/214532959",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_225F4EEF_299104083_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "#첫사랑",
+                    "time": "38:40",
+                    "artist": "볼빨간사춘기",
+                    "groupSong": false,
+                    "rawLine": "🎤 38:40 | 체비 - #첫사랑"
+                },
+                {
+                    "title": "고민중독",
+                    "time": "45:10",
+                    "artist": "QWER",
+                    "groupSong": false,
+                    "rawLine": "🎤 45:10 | 체비 - 고민중독 /* 47:33  ??ㅋㅋ */"
+                },
+                {
+                    "title": "좋아하나봐",
+                    "time": "52:37",
+                    "artist": "샘김",
+                    "groupSong": false,
+                    "rawLine": "🎤 52:37 | 체비 - 좋아하나봐"
+                },
+                {
+                    "title": "yours",
+                    "time": "5:18:56",
+                    "artist": "데이먼스 이어",
+                    "groupSong": false,
+                    "rawLine": "🎤 5:18:56 | 체비 - yours"
                 }
             ]
         }
