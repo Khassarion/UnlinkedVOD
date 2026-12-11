@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-12-07T09:00:04.887522+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-12-11T07:49:22.337229+00:00";
 const songs = [
   {
     "title": "0+0",
@@ -15877,6 +15877,25 @@ const songs = [
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
+    "title": "생각을 멈추다 보면",
+    "artist": "최유리",
+    "versions": [
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214770571?change_second=6382",
+        "videoTitle": "소통 - 노래 깎기(생각을 멈추다 보면)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_0A62E8F7_299166803_1_r&column=2&t=1796915570",
+        "subscribePlusRequired": false,
+        "noMistake": true,
+        "recommended": true,
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""

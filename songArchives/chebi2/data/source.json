@@ -1300,6 +1300,7 @@
             "date": "2026-04-01",
             "url": "https://vod.sooplive.com/player/191517163",
             "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260401_611FA449_292881249_1_r&column=2&t=1775073332",
+            "subscribePlusRequired": false,
             "songInfo": [
                 {
                     "title": "히로인",
@@ -1332,16 +1333,16 @@
                 {
                     "title": "그대만 있다면",
                     "time": "4:04:37",
-                    "artist": "너드 커넥션",
+                    "artist": "러브홀릭",
                     "groupSong": false,
-                    "rawLine": "4:04:37 | 🎤체비 - 그대만 있다면 (너드 커넥션)"
+                    "rawLine": "4:04:37 | 🎤체비 - 그대만 있다면 (러브홀릭)"
                 },
                 {
                     "title": "달빛에 그려지는",
                     "time": "4:10:49",
                     "artist": "미연",
                     "groupSong": false,
-                    "rawLine": "4:10:49 | 🎤체비 - 달빛에 그려지는 (미연)\\"
+                    "rawLine": "4:10:49 | 🎤체비 - 달빛에 그려지는 (미연)"
                 },
                 {
                     "title": "에잇",
@@ -4701,6 +4702,124 @@
                     "artist": "데이먼스 이어",
                     "groupSong": false,
                     "rawLine": "🎤 5:18:56 | 체비 - yours"
+                }
+            ]
+        },
+        {
+            "title": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+            "date": "2026-12-07",
+            "url": "https://vod.sooplive.com/player/214705287",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261207_3E920874_299147081_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "Carry You",
+                    "time": "4:11:11",
+                    "artist": "Ruelle, Fleurie",
+                    "groupSong": false,
+                    "rawLine": "🎤 4:11:11 ~ 4:15:37 | 체비 - Carry You"
+                },
+                {
+                    "title": "그렇게 살아가는 것",
+                    "time": "4:22:00",
+                    "artist": "허회경",
+                    "groupSong": false,
+                    "rawLine": "🎤 4:22:00 ~ 4:25:15 | 체비 - 그렇게 살아가는 것 (허회경)"
+                },
+                {
+                    "title": "이름에게",
+                    "time": "4:26:32",
+                    "artist": "아이유",
+                    "groupSong": false,
+                    "rawLine": "🎤 4:26:32 ~ 4:31:19 | 체비 - 이름에게"
+                }
+            ]
+        },
+        {
+            "title": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+            "date": "2026-12-08",
+            "url": "https://vod.sooplive.com/player/214807481",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "0+0",
+                    "time": "10:18:24",
+                    "artist": "한로로",
+                    "groupSong": false,
+                    "rawLine": "🎤 10:18:24 | 체비 - 0+0"
+                },
+                {
+                    "title": "봄꿈",
+                    "time": "10:22:55",
+                    "artist": "네네코 마시로",
+                    "groupSong": false,
+                    "rawLine": "🎤 10:22:55 | 체비 - 봄꿈 (네네코 마시로)"
+                },
+                {
+                    "title": "기다린만큼, 더",
+                    "time": "12:16:07",
+                    "artist": "검정치마",
+                    "groupSong": false,
+                    "rawLine": "🎤 12:16:07 ~ 12:19:35 | 체비 - 기다린만큼, 더 /*Feel This Moment Is Our Last (yoyotina)*/"
+                },
+                {
+                    "title": "그대만 있다면",
+                    "time": "12:21:33",
+                    "artist": "러브홀릭",
+                    "groupSong": false,
+                    "rawLine": "🎤 12:21:33 ~ 12:25:36 | 체비 - 그대만 있다면 (러브홀릭)"
+                },
+                {
+                    "title": "꿈꾸던 어른이 되었나요?",
+                    "time": "12:27:42",
+                    "artist": "머무르",
+                    "groupSong": false,
+                    "rawLine": "🎤 12:27:42 ~ 12:31:07 | 체비 - 꿈꾸던 어른이 되었나요? (머무르)"
+                },
+                {
+                    "title": "연의 편지",
+                    "time": "12:36:15",
+                    "artist": "이수현",
+                    "groupSong": false,
+                    "rawLine": "🎤 12:36:15 ~ 12:41:05 | 체비 - 연의 편지 (이수현)"
+                }
+            ]
+        },
+        {
+            "title": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+            "date": "2026-12-09",
+            "url": "https://vod.sooplive.com/player/214895947",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_056E6CB7_299193301_2_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "등대",
+                    "time": "2:05:47",
+                    "artist": "하현상",
+                    "groupSong": false,
+                    "rawLine": "🎤 2:05:47 ~ 2:09:26 | 체비 - 등대"
+                },
+                {
+                    "title": "우주(UNIVERSE)",
+                    "time": "2:17:58",
+                    "artist": "YOUHA(유하)",
+                    "groupSong": false,
+                    "rawLine": "🎤 2:17:58 ~ 2:20:45 | 체비 - 우주(UNIVERSE)"
+                },
+                {
+                    "title": "Orange",
+                    "time": "2:28:43",
+                    "artist": "SPYAIR",
+                    "groupSong": false,
+                    "rawLine": "🎤 2:28:43 ~ 2:32:34 | 체비 - Orange (SPYAIR)"
+                },
+                {
+                    "title": "먹구름",
+                    "time": "6:12:47",
+                    "artist": "윤하",
+                    "groupSong": false,
+                    "rawLine": "🎤 6:12:47 ~ 6:16:42 | 체비 - 먹구름"
                 }
             ]
         }

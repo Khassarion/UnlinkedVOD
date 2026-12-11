@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-11-29T22:49:32.221850+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-12-11T08:44:43.677569+00:00";
 const songs = [
   {
     "title": "-ERROR",
@@ -378,6 +378,25 @@ const songs = [
     ]
   },
   {
+    "title": "Dirty Work",
+    "artist": "aespa",
+    "versions": [
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=5719",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
     "title": "Eternal Snow",
     "artist": "달빛천사 OST",
     "versions": [
@@ -576,6 +595,25 @@ const songs = [
         "noMistake": false,
         "recommended": true,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
+    "title": "KISS N TELL",
+    "artist": "aespa",
+    "versions": [
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=6228",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -965,6 +1003,25 @@ const songs = [
         "noMistake": false,
         "recommended": true,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
+    "title": "RIDE",
+    "artist": "쏠",
+    "versions": [
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=4025",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -1503,6 +1560,25 @@ const songs = [
         "noMistake": false,
         "recommended": true,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
+    "title": "가을밤 떠난 너",
+    "artist": "케이시",
+    "versions": [
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=3498",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -2056,6 +2132,19 @@ const songs = [
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261123_C4BC631A_298812947_1_r",
         "subscribePlusRequired": true,
+        "noMistake": false,
+        "recommended": true,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=2406",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": true,
         "needsReview": false,
@@ -3524,6 +3613,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=4814",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -4203,6 +4305,19 @@ const songs = [
         "noMistake": true,
         "recommended": true,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=2828",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -5204,6 +5319,25 @@ const songs = [
     ]
   },
   {
+    "title": "외사랑",
+    "artist": "박진영",
+    "versions": [
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=3083",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
     "title": "우르릉 쾅쾅쾅",
     "artist": "스텔라장",
     "versions": [
@@ -5725,6 +5859,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=6827",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -5863,6 +6010,25 @@ const songs = [
         "noMistake": true,
         "recommended": true,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
+    "title": "청록",
+    "artist": "이츠",
+    "versions": [
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=7292",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }
@@ -6189,6 +6355,19 @@ const songs = [
         "noMistake": false,
         "recommended": true,
         "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://vod.sooplive.com/player/214949269?change_second=5277",
+        "videoTitle": "모든 노래 1절치기 (연습)",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": true,
         "groupSong": false,
         "groupMembers": ""
       }

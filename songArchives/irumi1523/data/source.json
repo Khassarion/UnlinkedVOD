@@ -3640,6 +3640,103 @@
                     "rawLine": "🎤 2:23:03 수채화 Love in Color (태연)"
                 }
             ]
+        },
+        {
+            "title": "모든 노래 1절치기 (연습)",
+            "date": "2026-12-10",
+            "url": "https://vod.sooplive.com/player/214949269",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_CBEC7036_299216523_1_r",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "꿈꾸던 어른이 되었나요?",
+                    "time": "40:06",
+                    "artist": "머무르",
+                    "recommended": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 40:06 꿈꾸던 어른이 되었나요? ■☆"
+                },
+                {
+                    "title": "생각을 멈추다 보면",
+                    "time": "47:08",
+                    "artist": "최유리",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 47:08 생각을 멈추다 보면 ※?"
+                },
+                {
+                    "title": "외사랑",
+                    "time": "51:23",
+                    "artist": "박진영",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 51:23 외사랑 (박진영) ?"
+                },
+                {
+                    "title": "가을밤 떠난 너",
+                    "time": "58:18",
+                    "artist": "케이시",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 58:18 가을밤 떠난 너 (케이시) ?"
+                },
+                {
+                    "title": "RIDE",
+                    "time": "1:07:05",
+                    "artist": "쏠",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 1:07:05 RIDE (쏠) ?"
+                },
+                {
+                    "title": "부디",
+                    "time": "1:20:14",
+                    "artist": "심규선",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 1:20:14 부디 ?"
+                },
+                {
+                    "title": "피차일반",
+                    "time": "1:27:57",
+                    "artist": "음율",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 1:27:57 피차일반 ?"
+                },
+                {
+                    "title": "Dirty Work",
+                    "time": "1:35:19",
+                    "artist": "aespa",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 1:35:19 Dirty Work (에스파) ?"
+                },
+                {
+                    "title": "KISS N TELL",
+                    "time": "1:43:48",
+                    "artist": "aespa",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 1:43:48 KISS N TELL (에스파) ?"
+                },
+                {
+                    "title": "잘 지내자, 우리",
+                    "time": "1:53:47",
+                    "artist": "최유리",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 1:53:47 잘 지내자, 우리 ?"
+                },
+                {
+                    "title": "청록",
+                    "time": "2:01:32",
+                    "artist": "이츠",
+                    "needsReview": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 2:01:32 청록 ?"
+                }
+            ]
         }
     ]
 }

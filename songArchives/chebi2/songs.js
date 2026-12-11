@@ -1,4 +1,4 @@
-const SONGS_DATA_LAST_UPDATED = "2026-12-07T08:10:22.000348+00:00";
+const SONGS_DATA_LAST_UPDATED = "2026-12-11T22:57:05.490698+00:00";
 const songs = [
   {
     "title": "#첫사랑",
@@ -282,6 +282,19 @@ const songs = [
         "videoTitle": "휴",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261005_D1BC4C1E_297619117_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214807481?change_second=37104",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -705,6 +718,19 @@ const songs = [
         "videoTitle": "로볼록스 (≖_≖ )",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261020_7351B37C_297987337_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://vod.sooplive.com/player/214705287?change_second=15071",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261207_3E920874_299147081_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -2140,6 +2166,25 @@ const songs = [
     ]
   },
   {
+    "title": "Orange",
+    "artist": "SPYAIR",
+    "versions": [
+      {
+        "date": "2026-12-09",
+        "url": "https://vod.sooplive.com/player/214895947?change_second=8923",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_056E6CB7_299193301_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      }
+    ]
+  },
+  {
     "title": "Paranoid",
     "artist": "ASH ISLAND",
     "versions": [
@@ -3346,7 +3391,7 @@ const songs = [
   },
   {
     "title": "그대만 있다면",
-    "artist": "너드 커넥션",
+    "artist": "러브홀릭",
     "versions": [
       {
         "date": "2026-04-01",
@@ -3354,6 +3399,19 @@ const songs = [
         "videoTitle": "체비",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260401_611FA449_292881249_1_r&column=2&t=1775073332",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214807481?change_second=44493",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -3411,6 +3469,19 @@ const songs = [
         "videoTitle": "[더켓몬] 첫 입주 + 오버워치 배치 + 아침 노래뱅",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260315_A9B62560_292421965_1_r&column=2&t=1773624756",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://vod.sooplive.com/player/214705287?change_second=15720",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261207_3E920874_299147081_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -3481,6 +3552,19 @@ const songs = [
         "videoTitle": "즐찾 5천 찍고 십어요",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260407_9958F6F9_293042885_1_r&column=2&t=1775945932",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214807481?change_second=44167",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -3609,6 +3693,19 @@ const songs = [
         "videoTitle": "호드 죽여주세요 운고로 분화구 ",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261126_29B12D16_298866717_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214807481?change_second=44862",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -4560,6 +4657,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-09",
+        "url": "https://vod.sooplive.com/player/214895947?change_second=7547",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_056E6CB7_299193301_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -4978,6 +5088,19 @@ const songs = [
         "videoTitle": "급싱크룸 ",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261014_F9F53B5D_297844957_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-09",
+        "url": "https://vod.sooplive.com/player/214895947?change_second=22367",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_056E6CB7_299193301_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -5651,6 +5774,19 @@ const songs = [
         "videoTitle": "✧ 오리지널 체비끼끼 ✧",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20260920_DE78C264_297269081_1_r&column=2&t=1790111618",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214807481?change_second=37375",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,
@@ -7307,6 +7443,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://vod.sooplive.com/player/214807481?change_second=45375",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_173E2309_299164277_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -7531,6 +7680,19 @@ const songs = [
         "needsReview": false,
         "groupSong": false,
         "groupMembers": ""
+      },
+      {
+        "date": "2026-12-09",
+        "url": "https://vod.sooplive.com/player/214895947?change_second=8278",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_056E6CB7_299193301_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
       }
     ]
   },
@@ -7724,6 +7886,19 @@ const songs = [
         "videoTitle": "소통 + 노래뱅 + 로볼록스 + 후열 롤 (,,>᎑<,,)",
         "views": 1000,
         "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261022_F4D474A5_298037145_2_r",
+        "subscribePlusRequired": false,
+        "noMistake": false,
+        "recommended": false,
+        "needsReview": false,
+        "groupSong": false,
+        "groupMembers": ""
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://vod.sooplive.com/player/214705287?change_second=15992",
+        "videoTitle": "✦ ⸜(๑˘◡˘๑)⸝ ⋆",
+        "views": 1000,
+        "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261207_3E920874_299147081_2_r",
         "subscribePlusRequired": false,
         "noMistake": false,
         "recommended": false,

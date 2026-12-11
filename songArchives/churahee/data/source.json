@@ -13320,6 +13320,24 @@
                     "rawLine": "🎤 이것은 아마 마지막 꽃잎 (심규선) 2:40:53 ☆"
                 }
             ]
+        },
+        {
+            "title": "소통 - 노래 깎기(생각을 멈추다 보면)",
+            "date": "2026-12-08",
+            "url": "https://vod.sooplive.com/player/214770571",
+            "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_0A62E8F7_299166803_1_r&column=2&t=1796915570",
+            "subscribePlusRequired": false,
+            "songInfo": [
+                {
+                    "title": "생각을 멈추다 보면",
+                    "time": "1:46:22",
+                    "artist": "최유리",
+                    "noMistake": true,
+                    "recommended": true,
+                    "groupSong": false,
+                    "rawLine": "🎤 생각을 멈추다 보면 (최유리) 1:46:22 ○■☆"
+                }
+            ]
         }
     ]
 }
